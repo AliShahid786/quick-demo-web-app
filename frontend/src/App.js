@@ -4,7 +4,7 @@ import ProductList from './components/ProductList';
 import ProductForm from './components/ProductForm';
 import './App.css';
 
-const API_URL = 'http://localhost:8080/api/products';
+const API_URL = 'http://localhost:8081/api/products';
 
 function App() {
   const [products, setProducts] = useState([]);
